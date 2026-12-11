@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Create-a-Ai-Contact, please cite it as below."
+type: software
+title: Create-a-Ai-Contact
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Clear email identity and lightweight landing page for an AI assistant, with a human fallback when it matters."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/Create-a-Ai-Contact"
+url: "https://museaibot.github.io/Create-a-Ai-Contact/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
