@@ -2,7 +2,6 @@
 
 # Create-a-Ai-Contact
 
-![Create A AI Contact](assets/hero.svg)
 
 > Clear email identity and lightweight landing page for an AI assistant, with a human fallback when it matters.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
